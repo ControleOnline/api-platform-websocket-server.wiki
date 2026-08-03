@@ -48,3 +48,7 @@ Home base da wiki tecnica do submodulo `api-platform-websocket-server`.
 ## Contexto
 
 Esta pagina deve ser a porta de entrada do modulo. Quando o modulo precisar de detalhe funcional, a documentacao continua nesta wiki e nao no AGENTS.md.
+
+## README migrado do repositorio
+
+- [README](README)

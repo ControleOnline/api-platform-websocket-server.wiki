@@ -3,3 +3,4 @@
 * [Wiki complementar](https://github.com/ControleOnline/app-community/wiki)
 * [Template de submódulo](Template-Home-Submodulo)
 * [Documentação para clientes](https://ajuda.controleonline.com/)
+* [README](README)
