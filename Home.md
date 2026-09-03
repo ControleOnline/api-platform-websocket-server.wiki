@@ -49,6 +49,12 @@ Home base da wiki tecnica do submodulo `api-platform-websocket-server`.
 
 Esta pagina deve ser a porta de entrada do modulo. Quando o modulo precisar de detalhe funcional, a documentacao continua nesta wiki e nao no AGENTS.md.
 
+## Operação e produção
+
+| Página | O que documenta |
+| --- | --- |
+| [Websocket — ownership único da porta 8080](Websocket-Ownership-Porta-8080) | Bind único em 0.0.0.0:8080, skip no CronJobService, crontab LaveGo sem websocket:start, tratamento EADDRINUSE |
+
 ## README migrado do repositorio
 
 - [README](README)
